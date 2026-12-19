@@ -1,7 +1,8 @@
 import Lake
 
-open System Lake DSL
+open Lake DSL
 
-package «learning-lean»
+package «learning-lean» where
+  fixedToolchain := true
 
 @[default_target] lean_lib LearningLean
